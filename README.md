@@ -15,9 +15,21 @@ Next.js (App Router), React, TypeScript, Tailwind CSS, Zod, Resend (E-Mail). Kei
 Ohne Resend-Werte meldet das Formular, dass nicht gesendet wurde.
 
 ## Struktur
-    src/app/          Seiten und API-Route /api/contact
-    src/components/   Kontaktformular
-    src/content/      Firmenname, Texte, Leistungen (hier ändern)
+    frontend/         Eigenständiges Next.js-Frontend
+    frontend/src/app/ Seiten und API-Route /api/contact
+    frontend/src/components/ UI-Komponenten
+    frontend/src/content/ Firmenname, Texte und Leistungen
+    backend/          Separater Backend-Bereich
+
+Frontend-Befehle über das Projekt-Root:
+
+    npm run dev
+    npm run build
+
+Oder direkt im Frontend:
+
+    cd frontend
+    npm run dev
 
 ## Vor der Veröffentlichung
 - Name prüfen (Marken, Firmenregister, Domains)
