@@ -1,5 +1,6 @@
 //frontend/src/components/hero.tsx
 
+import { asset } from "@/lib/utils";
 import Link from "next/link";
 
 export function Hero() {
@@ -7,7 +8,7 @@ export function Hero() {
     <section className="relative flex min-h-screen items-center bg-navy-900 pt-16">
       <div
         className="absolute inset-0 bg-cover bg-center opacity-30"
-        style={{ backgroundImage: "url('/images/bannerFurMarketingFrauReinigung.jpeg')" }}
+        style={{ backgroundImage: `url('${asset("/images/bannerFurMarketingFrauReinigung.jpeg")}')` }}
       />
       <div className="relative mx-auto max-w-7xl px-4 py-24">
         <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-accent">

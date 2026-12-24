@@ -1,5 +1,6 @@
 //frontend/src/components/services.tsx
 
+import { asset } from "@/lib/utils";
 import { services } from "@/content/services";
 import * as Icons from "lucide-react";
 
@@ -28,7 +29,7 @@ export function Services() {
                 <div className="relative aspect-[16/9] w-full overflow-hidden bg-gray-100">
                   {service.image ? (
                     <img
-                      src={service.image}
+                      src={asset(service.image)}
                       alt={service.title}
                       className="h-full w-full object-cover transition duration-300 hover:scale-105"
                       loading="lazy"

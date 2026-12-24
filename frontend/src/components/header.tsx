@@ -2,6 +2,7 @@
 
 "use client";
 
+import { asset } from "@/lib/utils";
 import { useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
@@ -24,7 +25,7 @@ export function Header() {
         {/* Logo-Bereich mit dynamischen Werten aus site */}
         <Link href="/" className="flex items-center gap-2">
           <img 
-            src={site.logo} 
+            src={asset(site.logo)} 
             alt={`${site.name} Logo`} 
             className="h-16 w-auto object-contain brightness-0 invert"
           />
