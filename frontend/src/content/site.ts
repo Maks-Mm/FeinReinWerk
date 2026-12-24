@@ -2,13 +2,14 @@
 
 export const site = {
   name: "FeinReinWerk",
-  tagline: "Professionelle Gebäudereinigung mit Tradition.", // Neu hinzugefügt für Footer
+  tagline: "Professionelle Gebäudereinigung mit Tradition.",
   email: "info@feinreinwerk.de",
   phone: "+49 123 456789",
+  logo: "/logo.svg/FeinReinWerkLogo1.png", // <-- Neu: Zentraler Pfad zum Logo (kann auch .svg sein)
   address: {
     street: "Musterstraße 1",
     zip: "12345",
     city: "Musterstadt",
   },
-  legalName: "FeinReinWerk GmbH", // Neu hinzugefügt für Footer Copyright
+  legalName: "FeinReinWerk GmbH",
 };

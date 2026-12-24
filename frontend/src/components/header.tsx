@@ -5,7 +5,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
-import { site } from "@/content/site";
+import { site } from "@/content/site"; // <-- Import wieder hinzugefügt
 
 const nav = [
   { href: "#services", label: "Services" },
@@ -19,9 +19,17 @@ export function Header() {
 
   return (
     <header className="fixed top-0 z-50 w-full border-b border-white/10 bg-navy-900/90 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
-        <Link href="/" className="text-xl font-bold tracking-tight text-white">
-          {site.name}
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4">
+        
+        {/* Logo-Bereich mit dynamischen Werten aus site */}
+        <Link href="/" className="flex items-center gap-2">
+          <img 
+            src={site.logo} 
+            alt={`${site.name} Logo`} 
+            className="h-16 w-auto object-contain brightness-0 invert"
+          />
+          {/* Unsichtbarer Text für Screenreader (Barrierefreiheit) */}
+          <span className="sr-only">{site.name} Startseite</span>
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
@@ -45,7 +53,7 @@ export function Header() {
         <button
           className="md:hidden"
           onClick={() => setOpen(!open)}
-          aria-label="Toggle menu"
+          aria-label="Menü umschalten"
         >
           {open ? <X className="text-white" /> : <Menu className="text-white" />}
         </button>
