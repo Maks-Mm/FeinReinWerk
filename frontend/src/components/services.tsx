@@ -16,28 +16,49 @@ export function Services() {
           </h2>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-8 md:grid-cols-2">
           {services.map((service) => {
             const Icon = (Icons as any)[service.icon] ?? Icons.Sparkles;
             return (
               <div
                 key={service.slug}
-                className="rounded-xl border border-gray-200 bg-white p-6 transition hover:shadow-lg"
+                className="overflow-hidden rounded-xl border border-gray-200 bg-white transition hover:shadow-lg"
               >
-                <Icon className="mb-4 h-8 w-8 text-accent" />
-                <h3 className="mb-2 text-lg font-semibold text-navy-900">
-                  {service.title}
-                </h3>
-                <p className="mb-4 text-sm text-gray-600">
-                  {service.description}
-                </p>
-                <ul className="space-y-1">
-                  {service.features.map((f) => (
-                    <li key={f} className="text-sm text-gray-500">
-                      · {f}
-                    </li>
-                  ))}
-                </ul>
+                {/* Bild oben */}
+                <div className="relative aspect-[16/9] w-full overflow-hidden bg-gray-100">
+                  {service.image ? (
+                    <img
+                      src={service.image}
+                      alt={service.title}
+                      className="h-full w-full object-cover transition duration-300 hover:scale-105"
+                      loading="lazy"
+                    />
+                  ) : (
+                    <div className="flex h-full w-full items-center justify-center">
+                      <Icon className="h-12 w-12 text-accent/40" />
+                    </div>
+                  )}
+                </div>
+
+                {/* Textbeschreibung unten */}
+                <div className="p-6">
+                  <div className="mb-3 flex items-center gap-3">
+                    <Icon className="h-6 w-6 shrink-0 text-accent" />
+                    <h3 className="text-lg font-semibold text-navy-900">
+                      {service.title}
+                    </h3>
+                  </div>
+                  <p className="mb-4 text-sm text-gray-600">
+                    {service.description}
+                  </p>
+                  <ul className="space-y-1">
+                    {service.features.map((f) => (
+                      <li key={f} className="text-sm text-gray-500">
+                        · {f}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             );
           })}
