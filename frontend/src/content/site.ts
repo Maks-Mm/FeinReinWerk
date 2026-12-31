@@ -7,9 +7,9 @@ export const site = {
   phone: "+49 163 7232249",
   logo: "/logo.svg/FeinReinWerkLogo1.png", // <-- Neu: Zentraler Pfad zum Logo (kann auch .svg sein)
   address: {
-    street: "Musterstraße 1",
+    street: "Europaplatz 1",
     zip: "12345",
-    city: "Musterstadt",
+    city: "Berlin",
   },
   legalName: "FeinReinWerk GmbH",
 };

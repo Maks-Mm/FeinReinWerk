@@ -2,14 +2,12 @@
   "name": "feinreinwerk",
   "private": true,
   "scripts": {
-    "dev": "npm --prefix frontend run dev",
-    "build": "npm --prefix frontend run build",
-    "start": "npm --prefix frontend run start",
-    "lint": "npm --prefix frontend run lint",
-    "install:frontend": "npm --prefix frontend install",
-    "audit:frontend": "npm --prefix frontend audit"
-  },
-  "dependencies": {
-    "lucide-react": "^1.95.0"
+    "dev": "pnpm --filter feinreinwerk-frontend dev",
+    "dev:backend": "pnpm --filter feinreinwerk-backend dev",
+    "build": "pnpm --filter feinreinwerk-frontend build",
+    "build:backend": "pnpm --filter feinreinwerk-backend build",
+    "start": "pnpm --filter feinreinwerk-frontend start",
+    "lint": "pnpm --filter feinreinwerk-frontend lint",
+    "lint:backend": "pnpm --filter feinreinwerk-backend lint"
   }
 }

@@ -1,0 +1,51 @@
+backend/
+├── prisma/
+│   ├── contract.prisma
+│   └── migrations/
+│
+├── src/
+│   ├── server.ts
+│   ├── app.ts
+│   │
+│   ├── config/
+│   │   ├── env.ts
+│   │   └── database.ts
+│   │
+│   ├── plugins/
+│   │   ├── cors.ts
+│   │   ├── rate-limit.ts
+│   │   └── swagger.ts
+│   │
+│   ├── modules/
+│   │   ├── health/
+│   │   │   └── health.routes.ts
+│   │   │
+│   │   └── contact/
+│   │       ├── contact.routes.ts
+│   │       ├── contact.schema.ts
+│   │       ├── contact.service.ts
+│   │       └── contact.repository.ts
+│   │
+│   ├── integrations/
+│   │   └── email/
+│   │       ├── email.service.ts
+│   │       └── templates/
+│   │
+│   ├── infrastructure/
+│   │   ├── logger/
+│   │   └── security/
+│   │
+│   └── shared/
+│       ├── errors/
+│       ├── middleware/
+│       ├── types/
+│       └── utils/
+│
+├── tests/
+│   ├── unit/
+│   └── integration/
+│
+├── package.json
+├── tsconfig.json
+├── prisma.config.ts
+└── .env.example
